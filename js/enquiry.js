@@ -23,8 +23,11 @@ document.querySelectorAll('.card-guide').forEach(c=>{
  const price=(c.querySelector('h3')||{}).textContent||'';
  const b=document.createElement('button');b.type='button';b.className='btn ghost sm';b.textContent='Request details';
  b.setAttribute('data-enquire','');b.dataset.title=base+(cat?' · '+cat.trim():'');b.dataset.price=price.trim();
- b.style.marginLeft='10px';wa.after(b);
+ const row=document.createElement('div');row.style.cssText='display:flex;flex-wrap:wrap;gap:10px;margin-top:auto';
+ wa.before(row);row.append(wa,b);
 });
+// make <button> enquiry buttons the same height as <a> buttons
+document.querySelectorAll('button[data-enquire]').forEach(b=>{b.style.lineHeight='inherit'});
 form.addEventListener('submit',async e=>{
  e.preventDefault();
  const fd=new FormData(form);
