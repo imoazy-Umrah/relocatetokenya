@@ -120,5 +120,21 @@
     "updated": "2026-11-28",
     "estate": "zambarani-homes-mombasa-apartments",
     "whatsapp_text": "Hi, I am interested in the Zambarani Homes in Mombasa. Ref ZMB-001."
+  },
+    {
+    "id": "C9-001",
+    "title": "Cloud 9 Beach Apartment",
+    "location": "Mombasa",
+    "type": "Apartment",
+    "mode": "sale",
+    "price": 0,
+    "price_usd": 0,
+    "image": "/images/properties/Cloud-9.webp",
+    "image_position": "center",
+    "description": "Cloud 9 Beach Apartment in Nyali, Mombasa. Contact us for current availability and pricing.",
+    "status": "available",
+    "updated": "2026-11-28",
+    "estate": "cloud-9-beach-apartment-mombasa",
+    "whatsapp_text": "Hi, I am interested in the Cloud 9 Beach Apartment in Mombasa. Ref C9-001."
   }
 ]
