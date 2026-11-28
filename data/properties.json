@@ -104,5 +104,21 @@
     "updated": "2026-11-28",
     "estate": "evoque-nyali-mombasa-apartments",
     "whatsapp_text": "Hi, I am interested in the Evoque Apartments in Nyali, Mombasa. Ref EVQ-001."
+  },
+    {
+    "id": "ZMB-001",
+    "title": "Zambarani Homes",
+    "location": "Mombasa",
+    "type": "Apartment",
+    "mode": "sale",
+    "price": 0,
+    "price_usd": 0,
+    "image": "/images/properties/zambarani-homes.webp",
+    "image_position": "center",
+    "description": "Premium apartments at Zambarani Homes, Mombasa. Contact us for current availability and pricing.",
+    "status": "available",
+    "updated": "2026-11-28",
+    "estate": "zambarani-homes-mombasa-apartments",
+    "whatsapp_text": "Hi, I am interested in the Zambarani Homes in Mombasa. Ref ZMB-001."
   }
 ]
