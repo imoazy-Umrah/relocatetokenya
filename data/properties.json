@@ -11,7 +11,7 @@
     "image_position": "top",
     "description": "Villa in Watamu, shown with exterior and interior views.",
     "status": "available",
-    "updated": "2026-11-16",
+    "updated": "2026-12-03",
     "whatsapp_text": "Hi, I am interested in the villa in Watamu, KES 39,015,000 (about USD 300,000). Ref WT-001."
   },
   {
@@ -26,7 +26,7 @@
     "image_position": "top",
     "description": "Villa in Karaba, shown with exterior and interior views.",
     "status": "available",
-    "updated": "2026-11-24",
+    "updated": "2026-12-04",
     "whatsapp_text": "Hi, I am interested in the villa in Karaba, KES 20,800,000 (about USD 160,000). Ref KRB-001."
   },
   {
@@ -41,7 +41,7 @@
     "image_position": "top",
     "description": "Villa in Sertun, shown with exterior and interior views.",
     "status": "available",
-    "updated": "2026-11-24",
+    "updated": "2026-12-05",
     "whatsapp_text": "Hi, I am interested in the villa in Sertun, KES 28,600,000 (about USD 220,000). Ref SRT-001."
   },
   {
@@ -56,7 +56,7 @@
     "image_position": "top",
     "description": "Prime beach plot in Watamu, offering an exceptional opportunity for development or a private coastal retreat.",
     "status": "available",
-    "updated": "2026-11-27",
+    "updated": "2026-12-06",
     "whatsapp_text": "Hi, I am interested in the beach plot in Watamu, KES 150,000,000 (about USD 1,150,000). Ref WTP-001."
   },
   {
@@ -69,7 +69,7 @@
     "image_position": "center",
     "description": "Apartments at Buxton Point, Mombasa. Contact us for current availability and prices.",
     "status": "available",
-    "updated": "2026-11-27",
+    "updated": "2026-12-07",
     "estate": "buxton-point-mombasa",
     "whatsapp_text": "Hi, I am interested in the apartments at Buxton Point, Mombasa. Ref BXP-001."
   },
@@ -85,11 +85,11 @@
     "image_position": "center",
     "description": "Exclusive residences at Bomayangu in Nyali, Mombasa. Contact us for current availability and pricing.",
     "status": "available",
-    "updated": "2026-11-27",
+    "updated": "2026-12-08",
     "estate": "bomayangu-nyali-mombasa-apartments",
     "whatsapp_text": "Hi, I am interested in the Bomayangu Apartments in Nyali, Mombasa. Ref BMY-001."
   },
-    {
+  {
     "id": "EVQ-001",
     "title": "Evoque Apartments, Nyali",
     "location": "Mombasa",
@@ -101,11 +101,11 @@
     "image_position": "center",
     "description": "Premium apartments at Evoque Nyali, Mombasa. Contact us for current availability and pricing.",
     "status": "available",
-    "updated": "2026-11-28",
+    "updated": "2026-12-09",
     "estate": "evoque-nyali-mombasa-apartments",
     "whatsapp_text": "Hi, I am interested in the Evoque Apartments in Nyali, Mombasa. Ref EVQ-001."
   },
-    {
+  {
     "id": "ZMB-001",
     "title": "Zambarani Homes",
     "location": "Mombasa",
@@ -117,11 +117,11 @@
     "image_position": "center",
     "description": "Premium apartments at Zambarani Homes, Mombasa. Contact us for current availability and pricing.",
     "status": "available",
-    "updated": "2026-11-28",
+    "updated": "2026-12-10",
     "estate": "zambarani-homes-mombasa-apartments",
     "whatsapp_text": "Hi, I am interested in the Zambarani Homes in Mombasa. Ref ZMB-001."
   },
-    {
+  {
     "id": "C9-001",
     "title": "Cloud 9 Beach Apartment",
     "location": "Mombasa",
@@ -133,8 +133,24 @@
     "image_position": "center",
     "description": "Cloud 9 Beach Apartment in Nyali, Mombasa. Contact us for current availability and pricing.",
     "status": "available",
-    "updated": "2026-11-28",
+    "updated": "2026-12-11",
     "estate": "cloud-9-beach-apartment-mombasa",
     "whatsapp_text": "Hi, I am interested in the Cloud 9 Beach Apartment in Mombasa. Ref C9-001."
+  },
+  {
+    "id": "VPG-001",
+    "title": "Vipingo Land",
+    "location": "Vipingo",
+    "type": "Land",
+    "mode": "sale",
+    "price": 0,
+    "price_usd": 0,
+    "image": "/images/properties/Vipingo.webp",
+    "image_position": "center",
+    "description": "Prime land for sale in Vipingo. Contact us for current availability and pricing.",
+    "status": "available",
+    "updated": "2026-12-12",
+    "estate": "vipingo-land",
+    "whatsapp_text": "Hi, I am interested in the land in Vipingo. Ref VPG-001."
   }
 ]
