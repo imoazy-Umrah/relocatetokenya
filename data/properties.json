@@ -152,5 +152,21 @@
     "updated": "2026-12-12",
     "estate": "vipingo-land",
     "whatsapp_text": "Hi, I am interested in the land in Vipingo. Ref VPG-001."
+  },
+    {
+    "id": "KZG-001",
+    "title": "Kizingo 4-Bedroom Apartment",
+    "location": "Mombasa",
+    "type": "Apartment",
+    "mode": "sale",
+    "price": 21000000,
+    "price_usd": 161538,
+    "image": "/images/properties/kizingo-4-bedroom.webp",
+    "image_position": "center",
+    "description": "4-bedroom apartment in Kizingo, Mombasa. Contact us for current availability and viewing arrangements.",
+    "status": "available",
+    "updated": "2026-12-14",
+    "estate": "kizingo-4-bedroom-apartment-mombasa",
+    "whatsapp_text": "Hi, I am interested in the 4-bedroom apartment in Kizingo, Mombasa, KES 21,000,000. Ref KZG-001."
   }
 ]
