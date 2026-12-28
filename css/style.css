@@ -397,3 +397,8 @@ button.btn{font-family:inherit;cursor:pointer}
 .enq-status{margin-top:4px;font-size:.95rem}
 .enq-status.ok{padding:14px 16px;background:#e8f3ee;border:1px solid #9ec7b8;color:#0f4a3a}
 .enq-status.bad{margin-top:12px;padding:12px 14px;background:#fdecea;border:1px solid #e0a79f;color:#661d1d}
+
+/* ---------- Hero photo zoom ---------- */
+.hero-media.zoom-wrap{position:relative}
+.zoomable{cursor:zoom-in}
+.hero-zoom{position:absolute;right:12px;bottom:12px;z-index:3;background:var(--ivory);color:var(--green);border:0;padding:.55em 1em;font:600 .82rem var(--sans);border-radius:var(--r);cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
