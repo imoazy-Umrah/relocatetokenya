@@ -1,3 +1,24 @@
+// Click a hero photo to see the whole image
+(()=>{
+ const imgs=document.querySelectorAll('.hero-media img,.door .ph img');
+ if(!imgs.length)return;
+ const lb=document.createElement('dialog');lb.className='lightbox';
+ const big=document.createElement('img'),x=document.createElement('button');
+ x.type='button';x.className='lb-close';x.textContent='Close';
+ lb.append(big,x);document.body.append(lb);
+ lb.addEventListener('click',()=>lb.close());
+ imgs.forEach(img=>{
+  const open=()=>{big.src=img.currentSrc||img.src;big.alt=img.alt;lb.showModal()};
+  const z=document.createElement('button');
+  z.type='button';z.className='hero-zoom';z.textContent='View full photo';
+  z.addEventListener('click',open);
+  img.addEventListener('click',open);
+  img.classList.add('zoomable');
+  img.parentElement.classList.add('zoom-wrap');
+  img.after(z);
+ });
+})();
+
 // Mobile menu + header state
 const header=document.querySelector('.site-header'),nav=document.getElementById('nav'),btn=document.querySelector('.menu-btn');
 btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
