@@ -1,0 +1,76 @@
+media:
+  - name: property-images
+    label: Property photos
+    input: images/properties
+    output: /images/properties
+    categories: [image]
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+
+content:
+  - name: properties
+    label: Properties
+    type: file
+    path: data/properties.json
+    format: json
+    fields:
+      - name: properties
+        label: Listings
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Reference
+            type: string
+            required: true
+          - name: title
+            type: string
+            required: true
+          - name: location
+            type: string
+            required: true
+          - name: type
+            type: select
+            options:
+              values: [Apartment, Villa, Land, House]
+          - name: mode
+            type: select
+            options:
+              values: [sale, rent]
+          - name: price
+            type: number
+            options:
+              min: 0
+          - name: price_usd
+            label: Approx. USD price
+            type: number
+            options:
+              min: 0
+          - name: bedrooms
+            type: number
+          - name: bathrooms
+            type: number
+          - name: size
+            type: string
+          - name: image
+            label: Main photo
+            type: image
+            options:
+              media: property-images
+          - name: image_position
+            type: select
+            options:
+              values: [center, top, bottom]
+          - name: description
+            type: text
+          - name: status
+            type: select
+            options:
+              values: [available, under-offer, sold]
+          - name: updated
+            type: date
+          - name: estate
+            type: string
+          - name: whatsapp_text
+            label: WhatsApp enquiry text
+            type: text
