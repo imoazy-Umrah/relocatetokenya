@@ -199,6 +199,23 @@
       "status": "available",
       "updated": "2026-12-26",
       "whatsapp_text": "Hi, I am interested in the Sea Home Villa in Kilifi. Ref KIL-001."
+    },
+    {
+      "id": "RIV-001",
+      "title": "Riva Apartments - Nyali",
+      "location": "Mombasa",
+      "type": "Apartment",
+      "mode": "sale",
+      "price": 7500000,
+      "price_usd": 57000,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "image": "/images/properties/riva.webp",
+      "image_position": "top",
+      "status": "available",
+      "updated": "2026-12-28",
+      "estate": "riva-apartments",
+      "whatsapp_text": "Hi I am interested in Riva Apartments can I have more information."
     }
   ]
 }
