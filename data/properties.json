@@ -208,8 +208,6 @@
       "mode": "sale",
       "price": 7500000,
       "price_usd": 57000,
-      "bedrooms": 1,
-      "bathrooms": 1,
       "image": "/images/properties/riva.webp",
       "image_position": "top",
       "status": "available",
