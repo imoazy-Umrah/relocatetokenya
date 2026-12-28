@@ -6,7 +6,7 @@ const empty=document.getElementById('empty'),bar=document.getElementById('filter
 const sel={loc:document.getElementById('f-loc'),type:document.getElementById('f-type'),price:document.getElementById('f-price')};
 let data=[];
 try{const r=await fetch('/data/properties.json',{cache:'no-cache'});data=await r.json()}catch(e){}
-data=(Array.isArray(data)?data:[]).filter(p=>p&&p.title);
+data=(Array.isArray(data)?data:data&&Array.isArray(data.properties)?data.properties:[]).filter(p=>p&&p.title);
 if(only)data=data.filter(p=>p.estate===only);
 const kes=n=>'KES '+Number(n).toLocaleString('en-US');
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
